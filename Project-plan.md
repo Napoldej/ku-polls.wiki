@@ -1,11 +1,3 @@
-> This is an example Project Plan for KU Polls. 
-> You may use it, but you should carefully read and customize it.
-
-# KU Polls Project Plan 
-
-Author:  Fatalai Jon    
-Revised: 18 Aug 2024
-
 ## Statement of Work
 
 The project will produce a web application for conducting polls and surveys that satisfies 
@@ -23,7 +15,7 @@ Project documents and technical documents are stored in the project wiki on Gith
 Project documents include:
 - [[Project Plan]]
 - [[Requirements]]
-- [[Vision and Scope]] statement
+- [[Vision Statement]]
 - Iteration Plan for each iteration
 - Summary of Retrospectives
 - Software design documents
