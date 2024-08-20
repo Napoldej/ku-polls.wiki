@@ -15,7 +15,7 @@ Project documents and technical documents are stored in the project wiki on Gith
 Project documents include:
 - [[Project Plan]]
 - [[Requirements]]
-- [[Vision Statement]]
+- [[Vision and Scope]] Statement
 - Iteration Plan for each iteration
 - Summary of Retrospectives
 - Software design documents
