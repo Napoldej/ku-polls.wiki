@@ -17,8 +17,7 @@ Project documents include:
 - [[Requirements]]
 - [[Vision and Scope]] Statement
 - Iteration Plan for each iteration
-- Summary of Retrospectives
-- Software design documents
+
 
 Tasks and other work for each iteration are recorded in a Github Project attached to the repository. The Github Project contains a Task Board for each iteration. 
 
