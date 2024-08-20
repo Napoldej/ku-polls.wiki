@@ -6,7 +6,7 @@ on Windows, Linux, or MacOS hosts containing the required software.
 
 ## Development Process
 
-Development will use an iterative process with 4 iterations. Each iteration has a length of one week starting on Monday and ending on Sunday.
+Development will use an Iterative & Incremental process with 4 iterations. Each iteration has a length of one week starting on Monday and ending on Sunday.
 
 ## Project Documents
 
