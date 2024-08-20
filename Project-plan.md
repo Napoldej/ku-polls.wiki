@@ -45,6 +45,7 @@ Each iteration starts on Monday and ends on Sunday.
 
 * `Python` programming language to implement the application.
 * `Django` web framework.
+* `Pycharm` for IDE
 * `Github` for source code repository, issue tracking, and automatic testing.
 * `Github Wiki` for project documents.
 * `Github Project` for backlog, task planning, and task boards iteration work management.
