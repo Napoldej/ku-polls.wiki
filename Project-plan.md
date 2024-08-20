@@ -1,3 +1,8 @@
+# Project plan
+Author: Napoldej Passornratchakul
+
+Revised: 20 Aug 2024
+
 ## Statement of Work
 
 The project will produce a web application for conducting polls and surveys that satisfies 
