@@ -1,4 +1,4 @@
-# Project plan
+# KU Polls Project plan
 Author: Napoldej Passornratchakul
 
 Revised: 20 Aug 2024
