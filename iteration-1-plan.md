@@ -23,3 +23,5 @@ A functional web application that shows poll questions and allows visitors to ch
 5. Poll data be persistent, although the application is restarted.
 6. Admin users can add, edit and delete polls.
 
+## Task
+All tasks were recorded in the [iteration 1](https://github.com/users/Napoldej/projects/4)
