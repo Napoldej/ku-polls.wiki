@@ -8,3 +8,7 @@ Welcome to the ku-polls wiki!
 
 ## Iteration plan
 * [[Iteration 1 plan]]
+
+## Installation Guide
+
+* [[Installation and Configuration]]
