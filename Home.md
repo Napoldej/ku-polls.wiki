@@ -5,5 +5,5 @@ Welcome to the ku-polls wiki!
 * [Project plan](https://github.com/Napoldej/ku-polls/wiki/Project-plan)
 * [[Domain Model]]
 
-##Iteration plan
+## Iteration plan
 * [[Iteration 1 plan]]
