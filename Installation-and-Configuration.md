@@ -1,25 +1,30 @@
 # Installation Guide
-Git clone application
+1.Git clone application
 ```python
 git clone https://github.com/Napoldej/ku-polls.git
 
 ```
 
-Create Virtual Environment
+2.Create Virtual Environment
 ``` python
 python -m venv env
 ```
 
-Download the requirement package for running this application
+3.Download the requirement package for running this application
 ```python
 pip install -r requirements.txt
 ```
 
-Run migrations
+4.Run migrations
 ```
 python manage.py migrate
 ```
-Download data
+5.Download data
 ```
 python manage.py loaddata data/polls.json
+```
+
+6.Run test
+```
+python manage.py test
 ```
