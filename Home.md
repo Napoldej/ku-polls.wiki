@@ -4,3 +4,4 @@ Welcome to the ku-polls wiki!
 * [Requirements](https://github.com/Napoldej/ku-polls/wiki/Requirements)
 * [Project plan](https://github.com/Napoldej/ku-polls/wiki/Project-plan)
 * [[Iteration 1 plan]]
+* [[Domain Model]]
