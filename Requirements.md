@@ -8,6 +8,7 @@
 7. Visitors can change their vote, while the poll is opened
 8. Each user is limited to one vote per poll question.
 9. There is the navigate link to the list of polls page
+10. The results page displays vote totals in a clean column layout without bullets.
 
 
 # Non-Functional Requirements
