@@ -26,5 +26,5 @@
 5. The result page layout visually changes.
 
 ## Tasks
-All were recorded in [iteration2]
+All were recorded in [iteration2](https://github.com/users/Napoldej/projects/4/views/2)
 
