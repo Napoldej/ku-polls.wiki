@@ -6,6 +6,9 @@
 5. Unauthenticated visitors cannot vote, but they can view. The poll page prompts them to log in.
 6. Each user has limited one vote in each poll
 7. Visitors can change their vote, while the poll is opened
+8. Each user is limited to one vote per poll question.
+9. There is the navigate link to the list of polls page
+
 
 # Non-Functional Requirements
 1. This program is written in Python
