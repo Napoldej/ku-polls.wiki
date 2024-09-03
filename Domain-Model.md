@@ -9,3 +9,13 @@
 it has a method called was_published() to check whether the question is recently published.
 
 - `Choice` This represents a choice the users can vote for in each question. it is related to the Question and has the attributes like choice_text, votes, and question.
+
+## How to use vote model
+<img width="1164" alt="Screenshot 2567-09-03 at 14 00 35" src="https://github.com/user-attachments/assets/bde1dd56-4295-4bc5-9520-bd54caf9020e">
+
+
+def votes(choice: Choice): --> int:
+     return Choice.objects.filter(choice = choice).count()
+
+
+     
