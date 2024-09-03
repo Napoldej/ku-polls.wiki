@@ -11,8 +11,8 @@ it has a method called was_published() to check whether the question is recently
 - `Choice` This represents a choice the users can vote for in each question. it is related to the Question and has the attributes like choice_text, votes, and question.
 
 ## How to use vote model
-<img width="1164" alt="Screenshot 2567-09-03 at 14 00 35" src="https://github.com/user-attachments/assets/bde1dd56-4295-4bc5-9520-bd54caf9020e">
 
+<img width="893" alt="Screenshot 2567-09-03 at 14 17 03" src="https://github.com/user-attachments/assets/f8d7e0de-eb68-43af-96e3-f39321ba7c3f">
 
 
 def votes(choice: Choice): --> int:
