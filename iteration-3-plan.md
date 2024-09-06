@@ -22,4 +22,4 @@ This iteration aims to add an end date to polls, improve the navigation and page
 7. Add login and logout functionality with consistent UI elements.
 
 ## Tasks
-All tasks were recorded in [here]()
+All tasks were recorded in [here](https://github.com/users/Napoldej/projects/4/views/3)
