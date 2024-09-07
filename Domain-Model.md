@@ -16,10 +16,10 @@ it has a method called was_published() to check whether the question is recently
 ## How to use Vote class
 
 - The Vote class represents a vote cast by a user for a specific choice in a poll. Each Vote instance connects a User and a Choice, allowing you to track which user voted for which choice in a poll.
-
+```
 def votes(choice: Choice): --> int:
      """Return the total number of votes for a choice."""
      return Vote.objects.filter(choice = choice).count()
-
+```
 
      
