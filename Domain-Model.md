@@ -10,14 +10,16 @@ it has a method called was_published() to check whether the question is recently
 
 - `Choice` This represents a choice the users can vote for in each question. it is related to the Question and has the attributes like choice_text, votes, and question.
 
-## How to use vote model
+## Revised Domain Model
+<img width="886" alt="Screenshot 2567-09-07 at 14 34 13" src="https://github.com/user-attachments/assets/98387a10-92fb-47ab-a140-c8eae1510340">
 
-<img width="893" alt="Screenshot 2567-09-03 at 14 17 03" src="https://github.com/user-attachments/assets/f8d7e0de-eb68-43af-96e3-f39321ba7c3f">
+## How to use Vote class
 
+- The Vote class represents a vote cast by a user for a specific choice in a poll. Each Vote instance connects a User and a Choice, allowing you to track which user voted for which choice in a poll.
 
 def votes(choice: Choice): --> int:
      """Return the total number of votes for a choice."""
-     return Vote.objects.filter(question = choice.question).count()
+     return Vote.objects.filter(choice = choice).count()
 
 
      
