@@ -17,4 +17,4 @@ This iteration aims to produce a good-quality app that others can install and ru
 
 ## Tasks
 
-All tasks were recorded in [here]()
+All tasks were recorded in [here](https://github.com/users/Napoldej/projects/4/views/4)
